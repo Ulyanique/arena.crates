@@ -1,0 +1,1 @@
+{"name":"parley_emoji","vers":"0.14.0","deps":[],"cksum":"5bbf00ee69c3c72a0ed82cd1a0f178db7953bbc9fb0e111a9f77e8cc9471f7a1","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.96","pubtime":"2026-12-02T20:42:46Z"}
