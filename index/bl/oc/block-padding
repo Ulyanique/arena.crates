@@ -1,0 +1,1 @@
+{"name":"block-padding","vers":"0.4.2","deps":[{"name":"hybrid-array","req":"^0.4.3","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"710f1dd022ef4e93f8a438b4ba958de7f64308434fa6a87104481645cc30068b","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2025-11-26T15:01:21Z"}

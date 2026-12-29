@@ -1,0 +1,1 @@
+{"name":"unicode-id","vers":"0.3.7","deps":[{"name":"criterion2","req":"^3.0.4","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"65dd75ab2d9d379dbe86d4059e91d8b5a6e7054865eaba1ddbfc7a817ff96392","features":{"bench":[],"default":[],"no_std":[]},"yanked":false,"rust_version":"1.17","pubtime":"2026-09-19T02:46:02Z"}

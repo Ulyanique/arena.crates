@@ -1,1 +1,2 @@
 {"name":"unicode-properties","vers":"0.1.4","deps":[],"cksum":"7df058c713841ad818f1dc5d3fd88063241cc61f49f5fbea4b951e8cf5a8d71d","features":{"default":["general-category","emoji"],"emoji":[],"general-category":[]},"yanked":false,"pubtime":"2025-10-30T16:34:55Z"}
+{"name":"unicode-properties","vers":"0.1.5","deps":[],"cksum":"993ad287eb20e8ba755312801cfe1413e0f25d604075863acaddca10b04c1833","features":{"default":["general-category","emoji"],"emoji":[],"general-category":[]},"yanked":false,"pubtime":"2026-10-31T18:12:10Z"}

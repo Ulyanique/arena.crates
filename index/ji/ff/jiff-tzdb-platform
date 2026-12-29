@@ -1,0 +1,1 @@
+{"name":"jiff-tzdb-platform","vers":"1.0.0","deps":[{"name":"jiff-tzdb","req":"^1.0.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"dc65b284afcfa8f6cf189c7274c805505314a7ab975c60e1f548bff56525420e","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-15T21:46:38Z"}

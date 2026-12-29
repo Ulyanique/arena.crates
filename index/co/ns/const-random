@@ -1,0 +1,1 @@
+{"name":"const-random","vers":"0.1.20","deps":[{"name":"const-random-macro","req":"^0.1.17","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"d38d4bb3e79c716fd0330d8da84171b0135e59e01076e99f22b75a64c56e952c","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-23T21:29:24Z"}

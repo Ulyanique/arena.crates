@@ -1,0 +1,1 @@
+{"name":"pathfinder_simd","vers":"0.5.7","deps":[{"name":"rustc_version","req":"^0.4","features":[],"optional":false,"default_features":true,"target":null,"kind":"build"}],"cksum":"866282e66a5609f51217181eecb81cf4f2bf78c79d41b662f9cf711e0fcb60ff","features":{"pf-no-simd":[]},"yanked":false,"pubtime":"2026-11-23T19:33:26Z"}
